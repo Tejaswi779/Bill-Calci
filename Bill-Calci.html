@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Electricity Bill Calculator</title>
+    <link type="text/css" rel="stylesheet" href="./Bill-Calci.CSS"></link>
+</head>
+<body>
+    <div class="header">
+      <h1>Electricity Bill Calculator</h1>  
+    </div>
+    <main class="container"> 
+        <h2>Ekectricity Bill Calculator</h2> 
+    <div class="info">
+        <table>
+            <tr>
+               <th>Consumption Slabs (Units)</th>
+               <th>Rate per Unit (INR)</th> 
+            </tr>
+            <tr>
+               <td>First 100 units (0-100)</td>
+                <td>5</td>
+            </tr>
+            <tr>
+               <td>Next 100 units (101-200)</td>
+                <td>7</td>
+            </tr>
+            <tr>
+                <td>Above 200 units (201 and above)</td>
+                <td>10</td>
+            </tr>
+        </table>
+    </div>  
+    <div class="calc-box">
+      <input id="units" type="number" placeholder="Enter units consumed.."><br>
+      <button onclick="calculateBill()">Calculate Bill</button>
+      <p id="billResult"></p>
+    </div>
+    <h3>ID No:2500030364 </h3>
+    <h3>Name:Tejaswi</h3>
+</main>
+    <script src="./Bill-Calci.Js"></script>
+</body>
+</html>
